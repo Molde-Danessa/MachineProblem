@@ -1,0 +1,15 @@
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\bin\Debug\Molde_MP.exe.config
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\bin\Debug\Molde_MP.exe
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\bin\Debug\Molde_MP.pdb
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.csproj.AssemblyReference.cache
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\MainWindow.g.cs
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\App.g.cs
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP_MarkupCompile.cache
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP_MarkupCompile.lref
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\MainWindow.baml
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.g.resources
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.Properties.Resources.resources
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.csproj.GenerateResource.cache
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.csproj.CoreCompileInputs.cache
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.exe
+C:\Users\25-012s\source\repos\Molde_MP\Molde_MP\obj\Debug\Molde_MP.pdb
